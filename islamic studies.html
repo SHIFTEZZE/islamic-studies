@@ -1,3 +1,294 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عريضة مطلبية بشأن الإعلان عن نقط الطلبة</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1f4f2;--paper:#fff;--ink:#17241f;--green:#0b4a3a;--deep:#062f26;--gold:#c79a3b;--line:#c5d1cb;--err:#a3271b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.9 Tajawal,Tahoma,sans-serif}
+header{background:var(--deep) linear-gradient(45deg,transparent 48%,#c79a3b22 49% 51%,transparent 52%) 0 0/44px 44px;color:#fff;text-align:center;padding:44px 16px 110px}
+header p{margin:0;color:#e6d3a3}
+h1{font:700 clamp(30px,7vw,46px)/1.6 Amiri,serif;margin:6px auto 14px;max-width:720px}
+.star{position:relative;width:170px;height:170px;margin:26px auto 30px;display:grid;place-content:center}
+.star:before,.star:after{content:"";position:absolute;inset:14px;background:var(--green);border:2px solid var(--gold)}
+.star:after{transform:rotate(45deg)}
+.star div{position:relative;z-index:1;line-height:1.3}
+#count{display:block;font-size:46px;font-weight:700}
+.btn{display:inline-block;background:var(--gold);color:var(--deep);font-weight:700;padding:9px 30px;border-radius:40px;text-decoration:none}
+main{max-width:820px;margin:-70px auto 0;padding:0 14px 30px}
+article,form,.public-panel{background:var(--paper);border-radius:6px;box-shadow:0 10px 30px #062f2622;margin-bottom:22px;padding:30px clamp(18px,5vw,46px)}
+article{font:20px/2.1 Amiri,serif;outline:1px solid var(--gold);outline-offset:-10px;padding-block:40px}
+article h2{font-size:23px;line-height:1.8;color:var(--green);border-bottom:1px solid var(--line);padding-bottom:10px}
+article h3{font-size:21px;color:var(--green);margin:22px 0 0}
+article h3+p{margin-top:2px}
+.sign{text-align:left;font-weight:700}
+form,.public-panel{border-top:6px solid var(--green);scroll-margin-top:10px}
+form h2,.public-panel h2{margin:0;color:var(--green);font-size:25px}
+label{display:block;font-weight:700;margin-top:16px}
+input,select,button{font:inherit;border-radius:6px}
+input,select{width:100%;padding:10px 12px;border:1px solid var(--line);background:#fff}
+canvas{display:block;width:100%;aspect-ratio:3/1;border:2px dashed var(--line);border-radius:6px;background:#fff;touch-action:none;cursor:crosshair}
+button{padding:11px 18px;border:1px solid var(--green);cursor:pointer}
+#send{width:100%;margin-top:20px;background:var(--green);color:#fff;font-weight:700;font-size:19px}
+#send:disabled{opacity:.6}
+#clear{background:#fff;color:var(--green);padding:2px 16px;margin-top:8px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+small{display:block;margin-top:12px;line-height:1.7;color:#50625a}
+#msg{font-weight:700;margin:10px 0 0;color:var(--green)}
+#msg.err{color:var(--err)}
+.consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;line-height:1.6}
+.consent input{width:auto;margin-top:8px;flex:0 0 auto}
+.public-note{color:#50625a;margin:4px 0 18px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.stat{background:#f1f4f2;border:1px solid var(--line);border-radius:6px;padding:12px;text-align:center}
+.stat strong{display:block;color:var(--green);font-size:26px}
+.stat span{font-size:14px}
+.semester-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.semester-stat{background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px;text-align:center}
+.semester-stat strong{display:block;color:var(--green);font-size:20px}
+.list-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin-top:14px;min-width:420px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right}
+th{color:var(--green);background:#f1f4f2}
+.empty{text-align:center;color:#50625a;padding:18px}
+@media(max-width:520px){.semester-stats{grid-template-columns:repeat(2,minmax(0,1fr))}article{font-size:18px}.stats{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header>
+<p>طلبة شعبة الدراسات الإسلامية، جامعة عبد المالك السعدي</p>
+<h1>عريضة مطلبية بشأن الإعلان عن نقط الطلبة</h1>
+<div class="star"><div><span id="count">…</span>توقيع</div></div>
+<a class="btn" href="#f">وقّع العريضة</a>
+</header>
+<main>
+<article>
+<p>من: طلبة شعبة الدراسات الإسلامية<br>إلى السيد: عميد كلية الآداب والعلوم الإنسانية المحترم<br>وإلى السيد: رئيس شعبة الدراسات الإسلامية المحترم</p>
+<h2>الموضوع: طلب التعجيل بالإعلان عن النقط وضمان حق الطلبة في الاطلاع عليها</h2>
+<p>تحية طيبة وبعد،</p>
+<p>نحن، طلبة شعبة الدراسات الإسلامية، نتقدم إلى سيادتكم بهذه العريضة للتعبير عن انشغالنا بشأن تأخر الإعلان عن نقط المراقبة المستمرة والامتحانات، وما يترتب عن ذلك من صعوبات تؤثر على السير العادي لمسارنا الدراسي وعلى قدرتنا على تنظيم استعداداتنا للاستحقاقات الجامعية.</p>
+<p>إن معرفة الطالب لنقطه ليست مجرد مسألة إدارية، بل هي حق أساسي يتيح له تتبع مستواه الدراسي، وتقييم مكتسباته، ومعرفة مواطن القوة والضعف لديه، كما تمكنه من الاستعداد للاستدراك عند الاقتضاء، واتخاذ قرارات دراسية مبنية على معطيات واضحة.</p>
+<p>وانطلاقاً من ذلك، نلتمس منكم النظر في المطالب التالية:</p>
+<h3>1. التعجيل بالإعلان عن النقط</h3>
+<p>العمل على الإعلان عن نقط المراقبة المستمرة والامتحانات في أقرب الآجال الممكنة، مع الحرص على احترام آجال واضحة ومعقولة للإعلان عنها.</p>
+<h3>2. تمكين الطلبة من الاطلاع على نقطهم</h3>
+<p>ضمان تمكين كل طالب من معرفة نقطته في كل وحدة دراسية على حدة، بدل الاكتفاء بإعلان النتائج الإجمالية دون توضيح تفاصيلها.</p>
+<h3>3. مراعاة الآجال المرتبطة بالاستدراك</h3>
+<p>الحرص على توفير مدة زمنية كافية بين الإعلان عن النتائج واجتياز امتحانات الاستدراك، حتى يتمكن الطلبة من معرفة وضعيتهم الأكاديمية والاستعداد بشكل مناسب.</p>
+<h3>4. ضمان الشفافية في تدبير النقط</h3>
+<p>تمكين الطلبة من معرفة المساطر المعتمدة للاستفسار عن النقط أو طلب مراجعتها عند وجود خطأ مادي أو إشكال يستدعي التحقق، وفق الضوابط والإجراءات الجامعية المعمول بها.</p>
+<h3>5. تحسين التواصل مع الطلبة</h3>
+<p>إخبار الطلبة بمواعيد الإعلان عن النتائج، والتنبيه إلى أي تأخر محتمل مع توضيح أسبابه، تفادياً لحالة الغموض والارتباك التي قد تؤثر على مسارهم الدراسي.</p>
+<p>ونؤكد أن هذه المطالب لا تهدف إلى التدخل في الاستقلالية البيداغوجية للأساتذة أو التشكيك في مجهوداتهم، وإنما ترمي إلى تعزيز الشفافية والتنظيم، وضمان حق الطالب في الاطلاع على نتائجه في الوقت المناسب.</p>
+<p>وفي الختام، نأمل منكم التفاعل الإيجابي مع هذه المطالب، واتخاذ ما ترونه مناسباً من تدابير من أجل تحسين ظروف التمدرس وضمان حقوق الطلبة، بما يخدم مصلحة الجميع ويرتقي بجودة الحياة الجامعية.</p>
+<p>وتفضلوا بقبول فائق عبارات التقدير والاحترام.</p>
+<p class="sign">طلبة شعبة الدراسات الإسلامية</p>
+</article>
+
+<form id="f">
+<h2>وقّع العريضة</h2>
+<label for="name">الاسم الكامل</label>
+<input id="name" required minlength="3" maxlength="80" autocomplete="name">
+
+<label for="apogee">رقم أبوجي (Apogée) — اختياري</label>
+<input id="apogee" pattern="[0-9]{5,12}" inputmode="numeric" dir="ltr">
+<small>إدخال رقم أبوجي اختياري، ولا يُطلب إلا عند الحاجة إلى التحقق من التوقيع.</small>
+
+<label for="semester">الفصل الدراسي</label>
+<select id="semester" required>
+<option value="">اختر الفصل الدراسي</option>
+<option value="S1">الفصل الأول (S1)</option>
+<option value="S2">الفصل الثاني (S2)</option>
+<option value="S3">الفصل الثالث (S3)</option>
+<option value="S4">الفصل الرابع (S4)</option>
+<option value="S5">الفصل الخامس (S5)</option>
+<option value="S6">الفصل السادس (S6)</option>
+</select>
+
+<label class="consent" for="publicConsent">
+<input type="checkbox" id="publicConsent">
+<span>أوافق على نشر اسمي وفصلي الدراسي ضمن قائمة الموقع العلنية. أفهم أن هذا الاختيار اختياري، ويمكنني التوقيع دون نشر اسمي.</span>
+</label>
+<small>لن يُنشر رقم أبوجي أو التوقيع المكتوب بخط اليد. لن تظهر في القائمة العلنية إلا الأسماء التي وافق أصحابها على النشر.</small>
+
+<label id="sl">التوقيع (ارسم بإصبعك أو بالفأرة)</label>
+<canvas id="pad" width="600" height="200" role="img" aria-labelledby="sl"></canvas>
+<button type="button" id="clear">مسح التوقيع</button>
+<button id="send">أرسل توقيعي</button>
+<p id="msg" role="status"></p>
+<small>يُحفظ اسمك ورقم أبوجي وفصلك الدراسي وتوقيعك لغرض هذه العريضة فقط. يطّلع المنظمون على بيانات التوقيع، ولا يُنشر الاسم والفصل إلا بموافقتك أعلاه. لسحب توقيعك أو طلب حذف بياناتك تواصل مع المنظمين.</small>
+</form>
+
+<section class="public-panel" aria-labelledby="publicTitle">
+<h2 id="publicTitle">قائمة الموقعين على العريضة</h2>
+<p class="public-note">تظهر هنا فقط أسماء الطلبة الذين وافقوا على نشر أسمائهم وفصولهم الدراسية.</p>
+<div class="stats">
+  <div class="stat"><strong id="publicTotal">—</strong><span>إجمالي التوقيعات</span></div>
+  <div class="stat"><strong id="publicListed">—</strong><span>الأسماء المنشورة</span></div>
+</div>
+<h3 style="color:var(--green);margin:12px 0">التوقيعات حسب الفصل</h3>
+<div class="semester-stats" id="semesterStats">
+  <div class="semester-stat">S1<strong>—</strong></div><div class="semester-stat">S2<strong>—</strong></div>
+  <div class="semester-stat">S3<strong>—</strong></div><div class="semester-stat">S4<strong>—</strong></div>
+  <div class="semester-stat">S5<strong>—</strong></div><div class="semester-stat">S6<strong>—</strong></div>
+</div>
+<div class="list-wrap">
+<table>
+<thead><tr><th>الاسم</th><th>الفصل الدراسي</th><th>تاريخ التوقيع</th></tr></thead>
+<tbody id="signatories"><tr><td colspan="3" class="empty">جارٍ تحميل القائمة…</td></tr></tbody>
+</table>
+</div>
+<p id="publicMsg" class="public-note" role="status"></p>
+</section>
+</main>
+
+<script>
+const URL_ = 'https://dwymfhpykzzpmkkyrntb.supabase.co';
+const KEY = 'sb_publishable_MN5UVvGgMJ_GD1SeTPHKAA_dyFi_TOJ';
+const $ = id => document.getElementById(id);
+
+const rpc = (fn, body = {}) => fetch(`${URL_}/rest/v1/rpc/${fn}`, {
+  method: 'POST',
+  headers: { apikey: KEY, 'Content-Type': 'application/json' },
+  body: JSON.stringify(body)
+});
+
+const pad = $('pad');
+const ctx = pad.getContext('2d');
+let drawing = false;
+let signed = false;
+
+ctx.lineWidth = 3;
+ctx.lineCap = ctx.lineJoin = 'round';
+ctx.strokeStyle = '#16231f';
+
+const pos = e => {
+  const r = pad.getBoundingClientRect();
+  return [(e.clientX-r.left)*pad.width/r.width,(e.clientY-r.top)*pad.height/r.height];
+};
+
+pad.onpointerdown = e => {
+  drawing = true;
+  pad.setPointerCapture(e.pointerId);
+  ctx.beginPath();
+  ctx.moveTo(...pos(e));
+};
+pad.onpointermove = e => {
+  if (drawing) { ctx.lineTo(...pos(e)); ctx.stroke(); signed = true; }
+};
+pad.onpointerup = pad.onpointercancel = () => drawing = false;
+
+$('clear').onclick = () => {
+  ctx.clearRect(0,0,pad.width,pad.height);
+  signed = false;
+};
+
+const say = (message, err=false) => {
+  $('msg').textContent = message;
+  $('msg').className = err ? 'err' : '';
+};
+
+async function loadPublicData() {
+  try {
+    const [countResponse, listResponse] = await Promise.all([
+      rpc('get_count'),
+      rpc('get_public_signatories')
+    ]);
+
+    if (!countResponse.ok) throw new Error('تعذر تحميل العدد الإجمالي.');
+    const total = await countResponse.json();
+    $('count').textContent = total;
+    $('publicTotal').textContent = total;
+
+    if (!listResponse.ok) {
+      const detail = await listResponse.text();
+      throw new Error(detail || 'تعذر تحميل قائمة الموقعين.');
+    }
+
+    const rows = await listResponse.json();
+    $('publicListed').textContent = rows.length;
+
+    const counts = {S1:0,S2:0,S3:0,S4:0,S5:0,S6:0};
+    rows.forEach(row => { if (Object.hasOwn(counts,row.semester)) counts[row.semester]++; });
+
+    $('semesterStats').innerHTML = Object.entries(counts).map(([semester,n]) =>
+      `<div class="semester-stat">${semester}<strong>${n}</strong></div>`
+    ).join('');
+
+    const tbody = $('signatories');
+    if (!rows.length) {
+      tbody.innerHTML = '<tr><td colspan="3" class="empty">لم يوافق أي طالب بعد على نشر اسمه.</td></tr>';
+      return;
+    }
+
+    tbody.replaceChildren();
+    rows.forEach(row => {
+      const tr = document.createElement('tr');
+      const name = document.createElement('td');
+      const semester = document.createElement('td');
+      const date = document.createElement('td');
+      name.textContent = row.full_name;
+      semester.textContent = row.semester;
+      date.textContent = row.created_at ? new Date(row.created_at).toLocaleDateString('ar-MA') : '—';
+      tr.append(name,semester,date);
+      tbody.append(tr);
+    });
+    $('publicMsg').textContent = '';
+  } catch (error) {
+    $('publicMsg').textContent = 'تعذر تحميل القائمة العامة. تأكد من إعداد دالة get_public_signatories في Supabase.';
+    $('signatories').innerHTML = '<tr><td colspan="3" class="empty">القائمة غير متاحة حالياً.</td></tr>';
+    console.error('Public signatories error:',error);
+  }
+}
+
+$('f').onsubmit = async e => {
+  e.preventDefault();
+
+  if (!signed) return say('ارسم توقيعك أولاً.',true);
+
+  $('send').disabled = true;
+  say('جارٍ الإرسال...');
+
+  try {
+    const response = await rpc('sign_petition', {
+      p_name: $('name').value.trim(),
+      p_apogee: $('apogee').value.trim() || null,
+      p_semester: $('semester').value,
+      p_public_display: $('publicConsent').checked,
+      p_signature: pad.toDataURL('image/png')
+    });
+
+    if (!response.ok) {
+      const detail = await response.text();
+      let message = detail;
+      try {
+        const parsed = JSON.parse(detail);
+        message = parsed.message || parsed.details || parsed.hint || detail;
+      } catch {}
+      throw new Error(message || `HTTP ${response.status}`);
+    }
+
+    $('f').reset();
+    $('clear').click();
+    say('تم استلام توقيعك، شكراً لمساهمتك.');
+    await loadPublicData();
+  } catch (error) {
+    console.error('sign_petition error:',error);
+    say(`تعذر إرسال التوقيع: ${error.message}`,true);
+  } finally {
+    $('send').disabled = false;
+  }
+};
+
+loadPublicData();
+setInterval(loadPublicData,60000);
+</script>
+</body>
+</html>
 begin;
 
 alter table public.signatures
