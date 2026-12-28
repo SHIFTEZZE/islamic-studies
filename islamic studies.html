@@ -1,0 +1,88 @@
+begin;
+
+alter table public.signatures
+  add column if not exists semester text,
+  add column if not exists public_display boolean not null default false;
+
+alter table public.signatures
+  drop constraint if exists signatures_semester_check;
+
+alter table public.signatures
+  add constraint signatures_semester_check
+  check (semester is null or semester in ('S1','S2','S3','S4','S5','S6'));
+
+create or replace function public.sign_petition(
+  p_name text,
+  p_apogee text,
+  p_semester text,
+  p_public_display boolean,
+  p_signature text
+)
+returns void
+language plpgsql
+security definer
+set search_path = ''
+as $$
+declare
+  v_name text := btrim(p_name);
+  v_apogee text := nullif(btrim(p_apogee), '');
+begin
+  if v_name is null or char_length(v_name) < 3
+     or char_length(v_name) > 80 then
+    raise exception 'Invalid full name';
+  end if;
+
+  if p_semester not in ('S1','S2','S3','S4','S5','S6') then
+    raise exception 'Invalid semester';
+  end if;
+
+  if v_apogee is not null
+     and v_apogee !~ '^[0-9]{5,12}$' then
+    raise exception 'Invalid Apogee number';
+  end if;
+
+  if p_signature is null
+     or p_signature !~ '^data:image/png;base64,[A-Za-z0-9+/=]+$'
+     or char_length(p_signature) > 200000 then
+    raise exception 'Invalid signature';
+  end if;
+
+  insert into public.signatures
+    (full_name, apogee, semester, public_display,
+     signature, petition_version, privacy_version)
+  values
+    (v_name, v_apogee, p_semester,
+     coalesce(p_public_display, false),
+     p_signature, '1', '1')
+  on conflict (apogee) do nothing;
+end;
+$$;
+
+revoke all on function public.sign_petition(
+  text, text, text, boolean, text
+) from public;
+
+grant execute on function public.sign_petition(
+  text, text, text, boolean, text
+) to anon;
+
+create or replace function public.get_public_signatories()
+returns table (
+  full_name text,
+  semester text,
+  created_at timestamptz
+)
+language sql
+security definer
+set search_path = ''
+as $$
+  select s.full_name, s.semester, s.created_at
+  from public.signatures s
+  where s.public_display = truea
+  order by s.created_at desc;
+$$;
+
+revoke all on function public.get_public_signatories() from public;
+grant execute on function public.get_public_signatories() to anon;
+
+commit;
